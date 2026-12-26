@@ -1,0 +1,3 @@
+displayName = Rancor Mod
+author = Zocket
+version = 0.1
